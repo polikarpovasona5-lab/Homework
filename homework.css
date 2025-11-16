@@ -1,0 +1,151 @@
+body {
+  background-color: black;
+  color: white;
+}
+.container_1 {
+  position: relative; /* это нужно для расположения текста на картинке  */
+  display: block;
+  text-align: center;
+  font-size: 22px;
+}
+
+.container_1 img {
+  width: 1312px;
+  height: 672px;
+  padding-bottom: 32px;
+  padding-top: 64px;
+  padding-left: 64px;
+  padding-right: 132px;
+  border-radius: 64px;
+}
+.text /*должен быть класс, с заголовком обычным не работает */ {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  width: 80%;
+}
+.container_2 {
+  position: relative;
+  width: 1312px;
+  height: 167px;
+  display: flex;
+  justify-self: flex-start;
+  justify-content: space-between;
+  left: 270px;
+  top: 25px;
+  font-size: 22px;
+}
+
+.container_2 img {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 1000px;
+  left: 980px;
+  transform: translate(-20%, 0%);
+}
+
+.container_3 {
+  position: relative;
+  left: 270px;
+  width: 1333px;
+  height: 755px;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(57, 55, 55, 0.25);
+  gap: 20px; /* одинаковые отступы */
+  border-radius: 10%;
+}
+
+.named {
+  width: 1248px;
+  height: 64px;
+  font-size: 25px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  border-radius: 12px;
+}
+
+.input-textarea {
+  width: 1248px;
+  height: 414px;
+  font-size: 25px; /* Размер текста */
+  line-height: 1.5; /* Межстрочный интервал */
+  border-radius: 12px;
+}
+
+.buttons button {
+  width: 250px;
+  height: 50px;
+  font-size: 20px;
+  border-radius: 12px;
+  color: aliceblue;
+  background-color: rgb(27, 16, 100);
+}
+
+h4 {
+  font-size: 35px;
+}
+#cards {
+  width: 424px;
+  height: 350px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  max-width: 1312px;
+  border-radius: 24px;
+  margin: 0 270px;
+}
+.card-top {
+  position: relative;
+  height: 175px;
+  background: rgb(101, 101, 226);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 5px;
+  overflow: hidden;
+  width: 424px;
+  border-radius: 15px 15px 0 0;
+}
+.card-image {
+  width: 100%; /* Занимает всю ширину */
+  height: 100%; /* Занимает всю высоту */
+  object-fit: contain; /* Обрезает изображение чтобы заполнить область */
+  display: none;
+}
+.upload-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  border-radius: 20px;
+  background: rgb(45, 45, 116);
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.card-bottom {
+  height: 175px;
+  width: 424px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0 0 15px 15px;
+
+  h5 {
+    margin: 0;
+    text-align: center;
+    font-size: 35px;
+    color: black;
+  }
+  p {
+    margin: 0;
+    padding-left: 1em;
+    font-size: 30px;
+    color: black;
+  }
+}

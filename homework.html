@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Домашняя работа</title>
+    <link rel="stylesheet" href="homework.css" />
+  </head>
+  <header>
+    <div class="container_1">
+      <img src="./main_photo.jpg" alt="photo" />
+      <div class="text">
+        <span> ru </span>
+        <h1>Всем привет, это мой айти блог в стилеру</h1>
+        <p>Это домашняя работа от Стилеру</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="container_2">
+      <h2>Кто же я по жизни?</h2>
+      <img src="./my_photo.jpg" alt="it photo is mine" />
+      <div class="text_2">
+        <h3>Софья Поликарпова</h3>
+        <p>Место учебы ВШЭ</p>
+        <p>Возраст 18 лет</p>
+      </div>
+    </div>
+    <div class="container_3">
+      <h4>Создать новый пост</h4>
+      <input
+        type="text"
+        class="named"
+        id="name_post"
+        minlength="5"
+        placeholder=" Введите название поста"
+        required
+      />
+      <textarea
+        class="input input-textarea"
+        cols="40"
+        rows=""
+        id="about"
+        placeholder=" Введите описание поста"
+        required
+      ></textarea>
+      <div class="buttons">
+        <button id="createBtn">
+          <span>Выложить пост</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="cards"></div>
+    <template id="cardTemplate">
+      <div class="card">
+        <div class="card-top">
+          <img
+            class="card-image"
+            src=""
+            alt="Загруженное изображение"
+            style="display: none"
+          />
+          <div class="card-placeholder">Нажмите + для загрузки изображения</div>
+
+          <button class="upload-btn">+</button>
+
+          <input
+            type="file"
+            class="file-input"
+            accept="image/*"
+            style="display: none"
+          />
+        </div>
+
+        <div class="card-bottom">
+          <h5></h5>
+          <p></p>
+        </div>
+      </div>
+    </template>
+
+    <script src="./homework.js"></script>
+  </main>
+</html>
